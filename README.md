@@ -3,7 +3,7 @@
 Consistent daily practice of data structures and algorithms.
 
 ## 📊 Progress
-- Total Problems Solved: 280
+- Total Problems Solved: 281
 - Current Focus: Hard
 
 ## 📂 Repository Structure
